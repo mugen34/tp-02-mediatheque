@@ -1,6 +1,8 @@
+/workspaces/tp-02-mediatheque/src/test/java/fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoireTest.java
 /workspaces/tp-02-mediatheque/src/test/java/fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryJdbcIT.java
 /workspaces/tp-02-mediatheque/src/test/java/fr/tilleuls/mediatheque/emprunt/ScenarioQuotaIT.java
 /workspaces/tp-02-mediatheque/src/test/java/fr/tilleuls/mediatheque/emprunt/ServiceEmpruntTest.java
 /workspaces/tp-02-mediatheque/src/test/java/fr/tilleuls/mediatheque/penalite/CalculateurPenalitesTest.java
 /workspaces/tp-02-mediatheque/src/test/java/fr/tilleuls/mediatheque/penalite/GrilleTarifaireTest.java
 /workspaces/tp-02-mediatheque/src/test/java/fr/tilleuls/mediatheque/relance/LettreRelanceTest.java
+/workspaces/tp-02-mediatheque/src/test/java/fr/tilleuls/mediatheque/reservation/ServiceReservationTest.java
