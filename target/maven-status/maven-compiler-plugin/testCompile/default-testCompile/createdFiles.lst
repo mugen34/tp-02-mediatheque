@@ -1,0 +1,6 @@
+fr/tilleuls/mediatheque/emprunt/ScenarioQuotaIT.class
+fr/tilleuls/mediatheque/penalite/CalculateurPenalitesTest.class
+fr/tilleuls/mediatheque/emprunt/ServiceEmpruntTest.class
+fr/tilleuls/mediatheque/penalite/GrilleTarifaireTest.class
+fr/tilleuls/mediatheque/relance/LettreRelanceTest.class
+fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryJdbcIT.class

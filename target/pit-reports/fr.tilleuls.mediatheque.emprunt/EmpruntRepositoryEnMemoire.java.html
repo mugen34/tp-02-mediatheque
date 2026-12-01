@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+    <link rel="stylesheet" type="text/css" href="../style.css">
+</head>
+<body>
+
+
+<h1>EmpruntRepositoryEnMemoire.java</h1>
+
+<table class="src">
+
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_1'/>
+1
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_1'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>package fr.tilleuls.mediatheque.emprunt;</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_2'/>
+2
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_2'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_3'/>
+3
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_3'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>import fr.tilleuls.mediatheque.model.Emprunt;</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_4'/>
+4
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_4'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_5'/>
+5
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_5'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>import java.util.ArrayList;</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_6'/>
+6
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_6'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>import java.util.List;</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_7'/>
+7
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_7'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_8'/>
+8
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_8'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>/**</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_9'/>
+9
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_9'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> * Impl&#233;mentation en m&#233;moire, utilis&#233;e par les tests et la d&#233;mo.</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_10'/>
+10
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_10'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''> */</span></pre></td></tr>
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_11'/>
+11
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_11'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>public class EmpruntRepositoryEnMemoire implements EmpruntRepository {</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_12'/>
+12
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_12'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_13'/>
+13
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_13'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>    private final List&#60;Emprunt&#62; emprunts = new ArrayList&#60;&#62;();</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_14'/>
+14
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_14'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_15'/>
+15
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_15'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    @Override</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_16'/>
+16
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_16'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    public void enregistrer(Emprunt emprunt) {</span></pre></td></tr>
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_17'/>
+17
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_17'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>        emprunts.add(emprunt);</span></pre></td></tr>
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_18'/>
+18
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_18'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>    }</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_19'/>
+19
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_19'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_20'/>
+20
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_20'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    @Override</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_21'/>
+21
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_21'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    public boolean estEmprunte(String codeDocument) {</span></pre></td></tr>
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_22'/>
+22
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_22'>2</a>
+<span>
+1. estEmprunte : replaced boolean return with false for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::estEmprunte &rarr; KILLED<br/>
+2. estEmprunte : replaced boolean return with true for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::estEmprunte &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        return emprunts.stream()</span></pre></td></tr>
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_23'/>
+23
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_23'>2</a>
+<span>
+1. lambda$estEmprunte$0 : replaced boolean return with false for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::lambda$estEmprunte$0 &rarr; KILLED<br/>
+2. lambda$estEmprunte$0 : replaced boolean return with true for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::lambda$estEmprunte$0 &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>                .anyMatch(emprunt -&#62; emprunt.document().code().equals(codeDocument));</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_24'/>
+24
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_24'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    }</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_25'/>
+25
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_25'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''></span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_26'/>
+26
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_26'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    @Override</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_27'/>
+27
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_27'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    public int nombreEmpruntsEnCours(String numeroAdherent) {</span></pre></td></tr>
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_28'/>
+28
+</td>
+<td class='killed'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_28'>1</a>
+<span>
+1. nombreEmpruntsEnCours : replaced int return with 0 for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::nombreEmpruntsEnCours &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='killed'>        return (int) emprunts.stream()</span></pre></td></tr>
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_29'/>
+29
+</td>
+<td class='survived'>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_29'>2</a>
+<span>
+1. lambda$nombreEmpruntsEnCours$1 : replaced boolean return with true for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::lambda$nombreEmpruntsEnCours$1 &rarr; SURVIVED<br/>
+2. lambda$nombreEmpruntsEnCours$1 : replaced boolean return with false for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::lambda$nombreEmpruntsEnCours$1 &rarr; KILLED<br/>
+
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class='survived'>                .filter(emprunt -&#62; emprunt.adherent().numero().equals(numeroAdherent))</span></pre></td></tr>
+
+<tr>
+<td class='covered'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_30'/>
+30
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_30'></a>
+<span>
+</span>
+</span>
+</td>
+<td class='covered'><pre><span  class=''>                .count();</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_31'/>
+31
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_31'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>    }</span></pre></td></tr>
+
+<tr>
+<td class='na'>
+<a name='org.pitest.mutationtest.report.html.SourceFile@e91facf_32'/>
+32
+</td>
+<td class=''>
+<span class='pop'>
+<a href='#grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_32'></a>
+<span>
+</span>
+</span>
+</td>
+<td class=''><pre><span  class=''>}</span></pre></td></tr>
+
+
+
+<tr><td></td><td></td><td><h2>Mutations</h2></td></tr>
+
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@e91facf_22'>22</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_22'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>estEmprunte<br/><b>Killed by : </b>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_document_deja_emprunte_est_refuse()]</span></span> replaced boolean return with false for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::estEmprunte &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>estEmprunte<br/><b>Killed by : </b>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:une_bd_est_empruntee_pour_deux_semaines()]</span></span> replaced boolean return with true for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::estEmprunte &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@e91facf_23'>23</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_23'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>lambda$estEmprunte$0<br/><b>Killed by : </b>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_document_deja_emprunte_est_refuse()]</span></span> replaced boolean return with false for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::lambda$estEmprunte$0 &rarr; KILLED</span>
+</div> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>lambda$estEmprunte$0<br/><b>Killed by : </b>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_enfant_ne_peut_pas_depasser_trois_emprunts()]</span></span> replaced boolean return with true for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::lambda$estEmprunte$0 &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@e91facf_28'>28</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_28'/> 
+
+<p class='KILLED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>nombreEmpruntsEnCours<br/><b>Killed by : </b>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_enfant_ne_peut_pas_depasser_trois_emprunts()]</span></span> replaced int return with 0 for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::nombreEmpruntsEnCours &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+<tr>
+<td><a href='#org.pitest.mutationtest.report.html.SourceFile@e91facf_29'>29</a></td> 
+<td></td>
+<td>
+
+<a name='grouporg.pitest.mutationtest.report.html.SourceFile@e91facf_29'/> 
+
+<p class='SURVIVED'><span class='pop'>1.<span><b>1</b><br/><b>Location : </b>lambda$nombreEmpruntsEnCours$1<br/><b>Killed by : </b>none</span></span> replaced boolean return with true for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::lambda$nombreEmpruntsEnCours$1 &rarr; SURVIVED</span>
+<a title="Click to view covering tests" class="view-covered-by-tests" onClick="document.getElementById('MutationIdentifier-[location=Location-[clazz=fr.tilleuls.mediatheque.emprunt.EmpruntRepositoryEnMemoire,-method=lambda$nombreEmpruntsEnCours$1,-methodDesc=(Ljava/lang/String;Lfr/tilleuls/mediatheque/model/Emprunt;)Z],-indexes=[8],-mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator]').style.display=(document.getElementById('MutationIdentifier-[location=Location-[clazz=fr.tilleuls.mediatheque.emprunt.EmpruntRepositoryEnMemoire,-method=lambda$nombreEmpruntsEnCours$1,-methodDesc=(Ljava/lang/String;Lfr/tilleuls/mediatheque/model/Emprunt;)Z],-indexes=[8],-mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator]').style.display == 'block')?'none':'block';">Covering tests</a>
+<div class="covered-tests" id="MutationIdentifier-[location=Location-[clazz=fr.tilleuls.mediatheque.emprunt.EmpruntRepositoryEnMemoire,-method=lambda$nombreEmpruntsEnCours$1,-methodDesc=(Ljava/lang/String;Lfr/tilleuls/mediatheque/model/Emprunt;)Z],-indexes=[8],-mutator=org.pitest.mutationtest.engine.gregor.mutators.returns.BooleanTrueReturnValsMutator]" style="display:none;">Covered by tests:
+<ul>
+<li>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_enfant_ne_peut_pas_depasser_trois_emprunts()]</li> <li>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_adulte_ne_peut_pas_depasser_cinq_emprunts()]</li> <li>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_etudiant_peut_emprunter_jusqu_a_huit_documents()]</li> 
+</ul>
+</div></div> <p class='KILLED'><span class='pop'>2.<span><b>2</b><br/><b>Location : </b>lambda$nombreEmpruntsEnCours$1<br/><b>Killed by : </b>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_enfant_ne_peut_pas_depasser_trois_emprunts()]</span></span> replaced boolean return with false for fr/tilleuls/mediatheque/emprunt/EmpruntRepositoryEnMemoire::lambda$nombreEmpruntsEnCours$1 &rarr; KILLED</span>
+</div> 
+</td>
+</tr>
+
+</table>
+
+
+<h2>Active mutators</h2>
+<ul>
+<li class='mutator'>CONDITIONALS_BOUNDARY</li>
+<li class='mutator'>EMPTY_RETURNS</li>
+<li class='mutator'>FALSE_RETURNS</li>
+<li class='mutator'>INCREMENTS</li>
+<li class='mutator'>INVERT_NEGS</li>
+<li class='mutator'>MATH</li>
+<li class='mutator'>NEGATE_CONDITIONALS</li>
+<li class='mutator'>NULL_RETURNS</li>
+<li class='mutator'>PRIMITIVE_RETURNS</li>
+<li class='mutator'>TRUE_RETURNS</li>
+<li class='mutator'>VOID_METHOD_CALLS</li>
+
+</ul>
+
+<h2>Tests examined</h2>
+<ul>
+<li>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_enfant_ne_peut_pas_depasser_trois_emprunts()] (1 ms)</li><li>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_adulte_ne_peut_pas_depasser_cinq_emprunts()] (9 ms)</li><li>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_etudiant_peut_emprunter_jusqu_a_huit_documents()] (84 ms)</li><li>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:une_bd_est_empruntee_pour_deux_semaines()] (0 ms)</li><li>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_livre_est_emprunte_pour_trois_semaines()] (0 ms)</li><li>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_retour_qui_tomberait_un_lundi_est_reporte_au_mardi()] (1 ms)</li><li>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_document_deja_emprunte_est_refuse()] (6 ms)</li><li>fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest.[engine:junit-jupiter]/[class:fr.tilleuls.mediatheque.emprunt.ServiceEmpruntTest]/[method:un_dvd_est_emprunte_pour_une_semaine()] (105 ms)</li>
+</ul>
+
+<br/>
+
+Report generated by <a href='https://pitest.org'>PIT</a> 1.30.2 <a href='https://github.com/sponsors/hcoles'>support</a>
+
+</body>
+</html>
